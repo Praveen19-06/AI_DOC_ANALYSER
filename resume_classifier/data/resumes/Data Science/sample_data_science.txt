@@ -1,0 +1,1 @@
+Data Scientist with Python, SQL, pandas, numpy, machine learning, data analysis, Power BI, Tableau, statistics, and A/B testing experience. Built dashboards, cleaned datasets, and delivered insights for business teams. Education: BSc in Computer Science. Projects: churn prediction, sales forecasting, and customer segmentation.

@@ -1,0 +1,1 @@
+Machine Learning Engineer with Python, scikit-learn, TensorFlow, PyTorch, NLP, deep learning, feature engineering, model evaluation, and deployment experience. Built recommendation systems and classifiers. Education: MSc in AI. Projects include image classification and text sentiment modeling.

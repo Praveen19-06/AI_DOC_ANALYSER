@@ -1,0 +1,1 @@
+DevOps Engineer with Docker, Kubernetes, AWS, Linux, Terraform, Jenkins, CI/CD, Git, and monitoring experience. Built deployment pipelines, automated infrastructure, and managed cloud environments. Projects include container orchestration and release automation. Education: BSc in Computer Science.

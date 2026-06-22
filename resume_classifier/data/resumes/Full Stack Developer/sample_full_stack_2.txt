@@ -1,0 +1,1 @@
+Full Stack Developer with JavaScript, React, Node.js, Express, SQL, REST APIs, Docker, Git, HTML, CSS, and TypeScript. Built customer portals, payment flows, and internal tools. Education: BTech in Information Technology. Projects include SaaS dashboard and booking platform.

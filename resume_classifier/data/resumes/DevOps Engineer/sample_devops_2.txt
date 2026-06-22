@@ -1,0 +1,1 @@
+DevOps Engineer with AWS, Docker, Kubernetes, Jenkins, Terraform, Linux, Git, CI/CD, and observability skills. Automated build and deployment workflows and supported cloud infrastructure. Education: BSc in Computer Engineering. Projects: blue-green deployment, infra as code.

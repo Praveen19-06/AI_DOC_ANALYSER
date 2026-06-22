@@ -1,0 +1,1 @@
+Backend Developer with Python, Java, Node.js, Django, Flask, Spring Boot, SQL, REST APIs, and Git. Designed scalable services, improved database performance, and implemented authentication. Projects include order management and API platforms. Education: BTech in Software Engineering.

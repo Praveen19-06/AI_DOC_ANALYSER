@@ -1,0 +1,1 @@
+Cloud Engineer with AWS, Azure, GCP, Terraform, Docker, Kubernetes, Linux, networking, and infrastructure automation skills. Implemented scalable cloud architectures, cost optimization, and secure deployments. Projects include migration to AWS and multi-cloud setup. Education: BTech in Information Systems.

@@ -1,0 +1,1 @@
+Frontend Developer with JavaScript, TypeScript, React, Angular, HTML, CSS, Redux, Tailwind, and responsive design skills. Built reusable UI components, improved accessibility, and optimized performance. Projects include design systems and admin dashboards. Education: BSc in Information Technology.

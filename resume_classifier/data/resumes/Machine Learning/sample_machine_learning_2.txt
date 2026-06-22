@@ -1,0 +1,1 @@
+Machine Learning Engineer with Python, TensorFlow, PyTorch, scikit-learn, NLP, model tuning, feature engineering, and deployment skills. Delivered classification and recommendation models in production. Education: BSc in Computer Science. Projects: fraud detection, text analytics.

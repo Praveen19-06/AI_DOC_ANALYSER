@@ -1,0 +1,1 @@
+Backend Developer with Python, Django, Flask, Node.js, Spring Boot, SQL, REST APIs, authentication, and testing experience. Built scalable backend services and database schemas. Education: MSc in Computer Science. Projects: logistics API, billing service.

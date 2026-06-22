@@ -1,0 +1,1 @@
+Full Stack Developer with JavaScript, TypeScript, React, Node.js, Express, SQL, REST APIs, Git, HTML, and CSS. Built web applications end to end, integrated databases, and deployed services. Projects include e-commerce platform and dashboard app. Education: BTech in Computer Science.
